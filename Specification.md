@@ -9,6 +9,7 @@
 ### Admin
 - Supression de topic
 - Supression de réponse
+- Bannir / supprimer user
 
 ## Objectifs secondaires
 ### User
@@ -16,5 +17,5 @@
 - avatar
 
 ### Admin
-- Bannir / supprimer user / débannir
+- débannir
 

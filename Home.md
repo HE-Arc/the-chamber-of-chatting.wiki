@@ -9,8 +9,7 @@ __Teachers__
 * Alexander Wohlfahrt 
 
 ## Analysis
-* [Requirements](requirements)
-* [Detailed specifications](detailed-specifications)
+* [Specification](Specification)
 
 ## Design
 * [Diagrams](diagrams)

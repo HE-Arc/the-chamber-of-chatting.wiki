@@ -17,6 +17,4 @@ __Teachers__
 * [Mockups](mockups)
 
 ## Deliverables
-* [CI/CD](ci-cd)
-* [Slides]()
-* [Developers Manual](developers-manual)
+* [Slides](https://github.com/HE-Arc/the-chamber-of-chatting/files/11373057/The_Chamber_of_Chatting.pptx)

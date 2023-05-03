@@ -18,3 +18,5 @@ __Teachers__
 
 ## Deliverables
 * [Slides](https://github.com/HE-Arc/the-chamber-of-chatting/files/11373057/The_Chamber_of_Chatting.pptx)
+
+* Compte admin: admin / admin
